@@ -1,120 +1,282 @@
-<h1 align="center">Hi 👋, I'm Saleh Ali Ahmed Saleh</h1>
-<h3 align="center">Computer Science MSc Student | Teaching Assistant | Software Developer</h3>
+<div align="center">
+
+# Saleh Ali Ahmed Saleh
+
+### Computer Science Postgraduate Student
+### Teaching Assistant | Software Developer | Applied AI Researcher
+
+**Aden, Yemen**
+
+<p>
+  <a href="https://github.com/Alcabteen-saleh">
+    <img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  </a>
+  <a href="https://linkedin.com/in/saleh-ali-531275413">
+    <img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+  </a>
+  <a href="https://orcid.org/0009-0007-5110-022X">
+    <img src="https://img.shields.io/badge/ORCID-102216?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID Profile"/>
+  </a>
+  <a href="mailto:alcabteen.saleh36@gmail.com">
+    <img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+</div>
+
+## About
+
+I am a Computer Science postgraduate student, Teaching Assistant
+at the Faculty of Computer and Information Technology,
+University of Aden, and a software developer interested in
+building practical, research-informed technology solutions.
+
+My work brings together academic practice, software engineering,
+and applied research. I am particularly interested in how
+computational methods, artificial intelligence, and intelligent
+information systems can address practical problems through
+well-designed and reliable software.
+
+My technical work includes developing web and desktop applications,
+designing database-driven systems, and exploring AI-based approaches
+to information extraction, document processing, and intelligent
+decision support.
+
+I approach software development as a process of understanding
+problems, designing appropriate solutions, and translating
+technical knowledge into useful applications.
+
+## Academic Background
+
+**MSc in Computer Science**
+University of Aden | Currently pursuing
+
+**BSc in Computer Programming**
+University of Aden | 2021–2025
+Graduated with Excellent Honors.
+
+**Teaching Assistant**
+Faculty of Computer and Information Technology,
+University of Aden | 2025–Present
+
+Academic activities include university teaching support,
+preparation of educational and technical materials,
+student guidance, and participation in academic activities.
+
+## Research Focus
+
+My research interests are centered on the intersection of
+artificial intelligence, information systems, and practical
+computing applications.
+
+### Applied Artificial Intelligence
+- Machine Learning and intelligent classification.
+- Natural Language Processing (NLP).
+- Intelligent information systems.
+- AI-assisted decision support.
+
+### Document Intelligence
+- Optical Character Recognition (OCR).
+- Document processing and information extraction.
+- Automated resume analysis.
+- OCR evaluation using CER and WER.
+
+### Software and Information Systems
+- Software architecture and system design.
+- Database systems and information management.
+- Algorithms and computational problem-solving.
+- Digital transformation and workflow automation.
+
+### Broader Research Interests
+- Cybersecurity and digital security.
+- Data governance and information protection.
+- Technology and its interaction with society.
+
+## Selected Projects
+
+### 1. Argus Pro
+**Cybersecurity Learning & Security Analysis Platform**
+
+[![Repository](https://img.shields.io/badge/Repository-View_Project-102216?style=flat&logo=github&logoColor=white)](https://github.com/Alcabteen-saleh/Argus-pro)
+
+An educational cybersecurity platform designed to support
+security learning, analysis exercises, and responsible
+security assessment within controlled environments.
+
+**Documented technical components:**
+- Python and PySide6 desktop interface.
+- FastAPI and RESTful backend architecture.
+- JWT authentication and Role-Based Access Control (RBAC).
+- PostgreSQL and SQLAlchemy.
+- Database migrations with Alembic.
+- Reporting and data export capabilities.
+
+**Repository status:** Public repository documenting version 2.0.0.
+
+---
+
+### 2. PROOZ
+**AI-Powered Recruitment System**
+
+*Academic Graduation Project | 2025*
+
+PROOZ explores the use of artificial intelligence and
+document-processing techniques to improve the efficiency
+and objectivity of electronic recruitment.
+
+The project focuses on extracting information from resumes
+and evaluating candidate-job compatibility through
+computational approaches.
+
+**Research and technical components:**
+- Automated CV analysis and information extraction.
+- PDF document processing and OCR support.
+- TF-IDF and cosine similarity.
+- Sentence Transformers.
+- Machine Learning classification approaches.
+- Arabic and English language support.
+- Recruitment information management.
+
+**Experimental scope:**
+- 520 English CVs.
+- Five job categories.
+- Multiple approaches to candidate-job matching.
+
+**Academic objective:**
+Enhancing e-recruitment efficiency and objectivity
+in alignment with Sustainable Development Goal 8 (SDG 8).
+
+*Project repository: Not currently linked in this public profile.*
+
+---
+
+## Research & Academic Work
+
+### Current Research
+
+**A Comparative Literature Review of OCR Techniques
+and Their Potential Impact on Automated Resume Screening
+in a Yemeni Human Resource Management System**
+
+This research examines OCR techniques and their potential
+application in automated resume screening, with particular
+attention to document recognition accuracy and the requirements
+of human resource information systems in the Yemeni context.
+
+**Research dimensions:**
+- Comparative review of OCR approaches.
+- Document recognition and text extraction.
+- Character Error Rate (CER).
+- Word Error Rate (WER).
+- Automated resume screening.
+- Contextual application in Yemeni HR environments.
+
+**Publication status:** Under peer review for local publication.
+
+This manuscript is an ongoing academic contribution and
+has not yet been published.
+
+### Academic Development
+
+My academic development also involves studying algorithms,
+research methodology, advanced databases, and artificial
+intelligence, alongside university teaching and technical
+project development.
+
+## Technical Toolkit
+
+The following technologies reflect tools documented in my
+projects and development work. Their inclusion does not imply
+equal proficiency across all technologies.
+
+### Core Development
+
+<p>
+  <img src="https://img.shields.io/badge/Python-102216?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PySide6-102216?style=flat&logo=qt&logoColor=white" alt="PySide6"/>
+  <img src="https://img.shields.io/badge/FastAPI-102216?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/REST_APIs-102216?style=flat&logo=fastapi&logoColor=white" alt="REST APIs"/>
+</p>
+
+### Databases & Backend
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-102216?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-102216?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
+  <img src="https://img.shields.io/badge/Alembic-102216?style=flat" alt="Alembic"/>
+  <img src="https://img.shields.io/badge/JWT-102216?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+</p>
+
+### Artificial Intelligence & Document Processing
+
+<p>
+  <img src="https://img.shields.io/badge/TF--IDF-102216?style=flat" alt="TF-IDF"/>
+  <img src="https://img.shields.io/badge/Sentence_Transformers-102216?style=flat" alt="Sentence Transformers"/>
+  <img src="https://img.shields.io/badge/OCR-102216?style=flat" alt="OCR"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-102216?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+</p>
+
+### Development Environment
+
+<p>
+  <img src="https://img.shields.io/badge/Git-102216?style=flat&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-102216?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+## GitHub Activity
+
+Explore my public repositories, source code, and development
+history through my GitHub profile.
 
 <p align="center">
-[<img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452"/>](https://github.com/Alcabteen-saleh)
-[<img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=11d452"/>](https://linkedin.com/in/saleh-ali-531275413)
-[<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](mailto:alcabteen.saleh36@gmail.com)
+  <a href="https://github.com/Alcabteen-saleh?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Public_Repositories-102216?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories"/>
+  </a>
 </p>
 
-<hr/>
+## Academic & Professional Connections
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Alcabteen-saleh&color=11d452&style=for-the-badge" alt="Visitor Badge" />
+<p>
+  <strong>GitHub:</strong>
+  <a href="https://github.com/Alcabteen-saleh">
+    Alcabteen-saleh
+  </a>
 </p>
 
-# Hi, I'm Saleh Ali Ahmed Saleh 👋
-
-**Computer Science Postgraduate Student | Teaching Assistant | Software Developer**
-
-I'm a Computer Science postgraduate student and Teaching Assistant at the University of Aden, Yemen. I focus on designing and developing practical software solutions, with particular interests in Artificial Intelligence, Software Engineering, and intelligent information systems.
-
-I enjoy transforming ideas into functional applications and exploring how emerging technologies can address real-world challenges.
-
-## 🎓 Academic Background
-
-- **MSc in Computer Science** – University of Aden (Currently pursuing).
-- **BSc in Computer Programming** – University of Aden (2025), Excellent with Honors.
-- **Teaching Assistant** – Faculty of Computer and Information Technology, University of Aden.
-
-## 💻 Research & Technical Interests
-
-- Artificial Intelligence and Machine Learning.
-- Software Engineering and System Architecture.
-- Cybersecurity and Digital Security.
-- Optical Character Recognition (OCR) and Natural Language Processing (NLP).
-- Data Science and Intelligent Information Systems.
-- Algorithms and Database Systems.
-- AI Applications and Digital Transformation.
-
-## 🚀 Projects & Development
-
-I design and develop practical software solutions across different domains, including:
-
-- **AI-Powered Systems:** Intelligent recruitment and automated CV analysis.
-- **Cybersecurity Solutions:** Security-oriented applications and digital protection tools.
-- **Information Systems:** Data management, archiving, and workflow automation.
-- **Software Development:** Desktop and web applications built to solve practical problems.
-
-## 🔬 Research & Academic Interests
-
-My research interests revolve around applied Artificial Intelligence, OCR technologies, intelligent recruitment systems, and the role of emerging technologies in digital transformation.
-
-I am particularly interested in bridging academic research with practical software development.
-
-## 🌍 Beyond Code
-
-I believe technology is more than writing code. It is about understanding problems, designing meaningful solutions, and creating opportunities for positive change through knowledge and innovation.
-
-## 📫 Let's Connect
-
-I'm open to academic discussions, research collaborations, software development initiatives, and opportunities to exchange knowledge and ideas.
-
-**Building solutions. Exploring ideas. Learning continuously.**
-
-## 🏆 GitHub Trophies
-
-<p align="left">
-  <img src="https://github-profile-trophy-mu.vercel.app/?username=Alcabteen-saleh&theme=dark&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+<p>
+  <strong>LinkedIn:</strong>
+  <a href="https://linkedin.com/in/saleh-ali-531275413">
+    Professional Profile
+  </a>
 </p>
 
-## 💻 Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Java-102216?style=for-the-badge&logo=java&logoColor=11d452" alt="Java"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-102216?style=for-the-badge&logo=css3&logoColor=11d452" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/C%23-102216?style=for-the-badge&logo=csharp&logoColor=11d452" alt="C#"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/AWS-102216?style=for-the-badge&logo=amazonaws&logoColor=11d452" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/VS%20Code-102216?style=for-the-badge&logo=visualstudiocode&logoColor=11d452" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm"/>
-  <img src="https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-  <img src="https://img.shields.io/badge/Canva-102216?style=for-the-badge&logo=canva&logoColor=11d452" alt="Canva"/>
+<p>
+  <strong>ORCID:</strong>
+  <a href="https://orcid.org/0009-0007-5110-022X">
+    0009-0007-5110-022X
+  </a>
 </p>
 
-## 📊 GitHub Analytics
-
-<p align="left">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Alcabteen-saleh&show_icons=true&theme=dark" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Alcabteen-saleh&layout=compact&theme=dark" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alcabteen-saleh&theme=dark" alt="GitHub Streak" />
+<p>
+  <strong>Email:</strong>
+  <a href="mailto:alcabteen.saleh36@gmail.com">
+    alcabteen.saleh36@gmail.com
+  </a>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alcabteen-saleh&bg_color=102216&color=11d452&line=11d452&point=11d452&area=true&hide_border=true" alt="Activity Graph" />
-</p>
+---
 
+<div align="center">
+
+### Building Solutions. Developing Knowledge. Connecting Research with Technology.
+
+*Understanding problems, engineering practical solutions,
+and advancing knowledge through computing.*
+
+**Saleh Ali Ahmed Saleh**
+
+Aden, Yemen
+
+</div>
