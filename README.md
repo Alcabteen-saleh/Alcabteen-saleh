@@ -1,282 +1,269 @@
-<div align="center">
-
 # Saleh Ali Ahmed Saleh
 
-### Computer Science Postgraduate Student
-### Teaching Assistant | Software Developer | Applied AI Researcher
+<div align="center">
 
-**Aden, Yemen**
+### Computer Science | Software Engineering | Applied Artificial Intelligence
+
+**Teaching Assistant · MSc Student · Software Developer · Applied Researcher**
+
+Aden, Yemen
 
 <p>
   <a href="https://github.com/Alcabteen-saleh">
-    <img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+    <img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://linkedin.com/in/saleh-ali-531275413">
-    <img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+    <img src="https://img.shields.io/badge/LinkedIn-102216?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://orcid.org/0009-0007-5110-022X">
-    <img src="https://img.shields.io/badge/ORCID-102216?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID Profile"/>
+    <img src="https://img.shields.io/badge/ORCID-102216?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
   </a>
   <a href="mailto:alcabteen.saleh36@gmail.com">
     <img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
----
+*Building practical software solutions through computational thinking, engineering, and applied research.*
 
 </div>
 
-## About
+---
 
-I am a Computer Science postgraduate student, Teaching Assistant
-at the Faculty of Computer and Information Technology,
-University of Aden, and a software developer interested in
-building practical, research-informed technology solutions.
+## 01. Professional Profile
 
-My work brings together academic practice, software engineering,
-and applied research. I am particularly interested in how
-computational methods, artificial intelligence, and intelligent
-information systems can address practical problems through
-well-designed and reliable software.
+I am a Computer Science postgraduate student and Teaching Assistant at the Faculty of Computer and Information Technology, University of Aden, Yemen. My work combines academic engagement, software development, and applied research in intelligent computing systems.
 
-My technical work includes developing web and desktop applications,
-designing database-driven systems, and exploring AI-based approaches
-to information extraction, document processing, and intelligent
-decision support.
+My primary interest lies in translating computational concepts into practical software solutions. I work across application development, information systems, algorithms, and artificial intelligence, with particular attention to intelligent document processing, information extraction, and data-driven applications.
 
-I approach software development as a process of understanding
-problems, designing appropriate solutions, and translating
-technical knowledge into useful applications.
+Alongside my academic responsibilities, I develop software projects that explore how engineering principles and computational methods can address real-world problems.
 
-## Academic Background
+I value technical depth, systematic problem-solving, research-informed development, and the continuous refinement of knowledge through practical implementation.
 
-**MSc in Computer Science**
-University of Aden | Currently pursuing
+## 02. Academic Background
 
-**BSc in Computer Programming**
-University of Aden | 2021–2025
-Graduated with Excellent Honors.
+**Master of Science in Computer Science**  
+University of Aden, Yemen  
+*Currently pursuing*
 
-**Teaching Assistant**
-Faculty of Computer and Information Technology,
+**Bachelor of Science in Computer Programming**  
+University of Aden, Yemen | 2021–2025  
+*Excellent with Honors*
+
+**Teaching Assistant**  
+Faculty of Computer and Information Technology  
 University of Aden | 2025–Present
 
-Academic activities include university teaching support,
-preparation of educational and technical materials,
-student guidance, and participation in academic activities.
+Academic responsibilities and activities include:
 
-## Research Focus
+- Supporting university teaching and student learning.
+- Preparing technical and educational materials.
+- Explaining computational concepts and problem-solving methods.
+- Supporting practical programming and software development activities.
+- Contributing to academic and educational initiatives.
 
-My research interests are centered on the intersection of
-artificial intelligence, information systems, and practical
-computing applications.
+## 03. Research Interests
 
-### Applied Artificial Intelligence
-- Machine Learning and intelligent classification.
-- Natural Language Processing (NLP).
-- Intelligent information systems.
-- AI-assisted decision support.
+My research interests focus on the intersection of intelligent computing, information systems, and software engineering.
 
-### Document Intelligence
-- Optical Character Recognition (OCR).
-- Document processing and information extraction.
-- Automated resume analysis.
-- OCR evaluation using CER and WER.
+| Research Area | Areas of Interest |
+|---|---|
+| Artificial Intelligence | Machine Learning, intelligent classification, applied AI |
+| Natural Language Processing | Text processing, semantic representation, information extraction |
+| Document Intelligence | OCR, document analysis, automated resume screening |
+| Intelligent Information Systems | Decision support, recruitment systems, information management |
+| Software Engineering | System architecture, algorithms, database-driven applications |
+| Digital Technology | Cybersecurity, data governance, digital transformation |
 
-### Software and Information Systems
-- Software architecture and system design.
-- Database systems and information management.
-- Algorithms and computational problem-solving.
-- Digital transformation and workflow automation.
+**Current Research Direction**
 
-### Broader Research Interests
-- Cybersecurity and digital security.
-- Data governance and information protection.
-- Technology and its interaction with society.
+Particular attention is given to the practical application of AI and computational techniques in information systems, especially where document processing, data quality, and intelligent information extraction are essential.
 
-## Selected Projects
+## 04. Featured Projects
 
-### 1. Argus Pro
+Projects are presented according to their documented development and academic status.
+
+### 01 — Argus Pro
+
 **Cybersecurity Learning & Security Analysis Platform**
 
-[![Repository](https://img.shields.io/badge/Repository-View_Project-102216?style=flat&logo=github&logoColor=white)](https://github.com/Alcabteen-saleh/Argus-pro)
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-102216?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alcabteen-saleh/Argus-pro)
 
-An educational cybersecurity platform designed to support
-security learning, analysis exercises, and responsible
-security assessment within controlled environments.
+An educational cybersecurity-oriented software project designed to bring together security learning, analytical workflows, and structured application development.
 
-**Documented technical components:**
-- Python and PySide6 desktop interface.
-- FastAPI and RESTful backend architecture.
+**Technical Architecture**
+
+- Python and PySide6 for desktop application development.
+- FastAPI and RESTful APIs for backend services.
 - JWT authentication and Role-Based Access Control (RBAC).
-- PostgreSQL and SQLAlchemy.
-- Database migrations with Alembic.
-- Reporting and data export capabilities.
+- PostgreSQL for relational data management.
+- SQLAlchemy for database interaction.
+- Alembic for database migrations.
 
-**Repository status:** Public repository documenting version 2.0.0.
+**Project Focus:** Desktop application engineering, backend architecture, authentication, and information management.
+
+**Status:** Public development repository.
 
 ---
 
-### 2. PROOZ
+### 02 — PROOZ
+
 **AI-Powered Recruitment System**
 
-*Academic Graduation Project | 2025*
+*Undergraduate Graduation Project · 2025*
 
-PROOZ explores the use of artificial intelligence and
-document-processing techniques to improve the efficiency
-and objectivity of electronic recruitment.
+PROOZ explores how artificial intelligence and intelligent document processing can improve the efficiency and objectivity of electronic recruitment.
 
-The project focuses on extracting information from resumes
-and evaluating candidate-job compatibility through
-computational approaches.
+The system investigates automated resume analysis and candidate-job matching through computational techniques and machine learning approaches.
 
-**Research and technical components:**
-- Automated CV analysis and information extraction.
-- PDF document processing and OCR support.
+**Key Components**
+
+- Resume information extraction and analysis.
+- PDF processing and OCR-supported document recognition.
 - TF-IDF and cosine similarity.
 - Sentence Transformers.
-- Machine Learning classification approaches.
+- Machine learning classification approaches.
 - Arabic and English language support.
 - Recruitment information management.
 
-**Experimental scope:**
+**Experimental Scope**
+
 - 520 English CVs.
 - Five job categories.
-- Multiple approaches to candidate-job matching.
+- Multiple computational approaches to candidate-job matching.
 
-**Academic objective:**
-Enhancing e-recruitment efficiency and objectivity
-in alignment with Sustainable Development Goal 8 (SDG 8).
+**Research Objective**
 
-*Project repository: Not currently linked in this public profile.*
+Enhancing electronic recruitment efficiency and objectivity in alignment with Sustainable Development Goal 8 (SDG 8).
+
+*Project repository is not currently linked in this profile.*
 
 ---
 
-## Research & Academic Work
+## 05. Research & Academic Contributions
 
-### Current Research
+### Current Research Manuscript
 
-**A Comparative Literature Review of OCR Techniques
-and Their Potential Impact on Automated Resume Screening
-in a Yemeni Human Resource Management System**
+**A Comparative Literature Review of OCR Techniques and Their Potential Impact on Automated Resume Screening in a Yemeni Human Resource Management System**
 
-This research examines OCR techniques and their potential
-application in automated resume screening, with particular
-attention to document recognition accuracy and the requirements
-of human resource information systems in the Yemeni context.
+This ongoing research examines OCR techniques and their potential role in automated resume screening, focusing on document recognition, text extraction, and the evaluation of recognition accuracy.
 
-**Research dimensions:**
-- Comparative review of OCR approaches.
-- Document recognition and text extraction.
+**Research Dimensions**
+
+- Comparative analysis of OCR techniques.
+- Document recognition and information extraction.
 - Character Error Rate (CER).
 - Word Error Rate (WER).
 - Automated resume screening.
-- Contextual application in Yemeni HR environments.
+- Potential applications in Yemeni Human Resource Management Systems.
 
-**Publication status:** Under peer review for local publication.
+**Publication Status:** Under peer review for local publication.
 
-This manuscript is an ongoing academic contribution and
-has not yet been published.
+*This manuscript is an ongoing research contribution and has not yet been published or accepted.*
 
 ### Academic Development
 
-My academic development also involves studying algorithms,
-research methodology, advanced databases, and artificial
-intelligence, alongside university teaching and technical
-project development.
+My postgraduate studies and academic activities provide an ongoing foundation for developing expertise in:
 
-## Technical Toolkit
+- Advanced algorithms and computational complexity.
+- Advanced database systems.
+- Artificial intelligence and optimization.
+- Research methodology and scientific writing.
+- Software design and information systems.
 
-The following technologies reflect tools documented in my
-projects and development work. Their inclusion does not imply
-equal proficiency across all technologies.
+## 06. Technical Expertise
 
-### Core Development
+My technical toolkit reflects technologies used across my software development and academic work. Proficiency varies by technology and practical application.
+
+### Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/Python-102216?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PySide6-102216?style=flat&logo=qt&logoColor=white" alt="PySide6"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-102216?style=flat&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/JavaScript-102216?style=flat&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Java-102216?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C%23-102216?style=flat&logo=csharp&logoColor=white" alt="C#"/>
+  <img src="https://img.shields.io/badge/PHP-102216?style=flat&logo=php&logoColor=white" alt="PHP"/>
+</p>
+
+### Software & Application Development
+
+<p>
+  <img src="https://img.shields.io/badge/Flask-102216?style=flat&logo=flask&logoColor=white" alt="Flask"/>
   <img src="https://img.shields.io/badge/FastAPI-102216?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/REST_APIs-102216?style=flat&logo=fastapi&logoColor=white" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/PySide6-102216?style=flat&logo=qt&logoColor=white" alt="PySide6"/>
+  <img src="https://img.shields.io/badge/HTML5-102216?style=flat&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-102216?style=flat&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/REST_APIs-102216?style=flat" alt="REST APIs"/>
 </p>
 
-### Databases & Backend
+### Databases & Data Management
 
 <p>
+  <img src="https://img.shields.io/badge/MySQL-102216?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/PostgreSQL-102216?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQL-102216?style=flat" alt="SQL"/>
   <img src="https://img.shields.io/badge/SQLAlchemy-102216?style=flat&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
-  <img src="https://img.shields.io/badge/Alembic-102216?style=flat" alt="Alembic"/>
-  <img src="https://img.shields.io/badge/JWT-102216?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
 
-### Artificial Intelligence & Document Processing
+### Artificial Intelligence & Data Science
 
 <p>
-  <img src="https://img.shields.io/badge/TF--IDF-102216?style=flat" alt="TF-IDF"/>
-  <img src="https://img.shields.io/badge/Sentence_Transformers-102216?style=flat" alt="Sentence Transformers"/>
-  <img src="https://img.shields.io/badge/OCR-102216?style=flat" alt="OCR"/>
+  <img src="https://img.shields.io/badge/NumPy-102216?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-102216?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/Scikit--learn-102216?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/PyTorch-102216?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/OCR-102216?style=flat" alt="OCR"/>
+  <img src="https://img.shields.io/badge/NLP-102216?style=flat" alt="NLP"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-102216?style=flat&logo=huggingface&logoColor=white" alt="Hugging Face"/>
 </p>
 
-### Development Environment
+### Tools & Development Environment
 
 <p>
   <img src="https://img.shields.io/badge/Git-102216?style=flat&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-102216?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Docker-102216?style=flat&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Ubuntu-102216?style=flat&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Postman-102216?style=flat&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/VS_Code-102216?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Jupyter-102216?style=flat&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/n8n-102216?style=flat&logo=n8n&logoColor=white" alt="n8n"/>
 </p>
 
-## GitHub Activity
+## 07. GitHub & Open Source
 
-Explore my public repositories, source code, and development
-history through my GitHub profile.
+I use GitHub to document software projects, organize development work, and share technical contributions.
+
+Explore my repositories:
 
 <p align="center">
   <a href="https://github.com/Alcabteen-saleh?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Public_Repositories-102216?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories"/>
+    <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-102216?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
   </a>
 </p>
 
-## Academic & Professional Connections
+## 08. Academic & Professional Network
 
-<p>
-  <strong>GitHub:</strong>
-  <a href="https://github.com/Alcabteen-saleh">
-    Alcabteen-saleh
-  </a>
-</p>
-
-<p>
-  <strong>LinkedIn:</strong>
-  <a href="https://linkedin.com/in/saleh-ali-531275413">
-    Professional Profile
-  </a>
-</p>
-
-<p>
-  <strong>ORCID:</strong>
-  <a href="https://orcid.org/0009-0007-5110-022X">
-    0009-0007-5110-022X
-  </a>
-</p>
-
-<p>
-  <strong>Email:</strong>
-  <a href="mailto:alcabteen.saleh36@gmail.com">
-    alcabteen.saleh36@gmail.com
-  </a>
+<p align="center">
+  <a href="https://orcid.org/0009-0007-5110-022X">ORCID</a>
+  &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/saleh-ali-531275413">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Alcabteen-saleh">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:alcabteen.saleh36@gmail.com">Email</a>
 </p>
 
 ---
 
 <div align="center">
 
-### Building Solutions. Developing Knowledge. Connecting Research with Technology.
+### Research. Engineer. Build. Advance.
 
-*Understanding problems, engineering practical solutions,
-and advancing knowledge through computing.*
+**Building practical solutions. Developing technical knowledge. Connecting research with real-world applications.**
 
-**Saleh Ali Ahmed Saleh**
-
+*Saleh Ali Ahmed Saleh*  
+Computer Science · University of Aden  
 Aden, Yemen
 
 </div>
